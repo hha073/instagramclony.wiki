@@ -1,1 +1,1 @@
-Welcome to the instagramclony wiki!
+Welcome to the SPIDERMAN 
